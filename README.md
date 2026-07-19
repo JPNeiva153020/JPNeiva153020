@@ -13,17 +13,11 @@
 
 ## Sobre mim
 
-Sou desenvolvedor full stack com foco em arquitetura de software — a parte do trabalho que mais me atrai é planejar: definir stack, mapear personas, estruturar componentes, escrever documentação e garantir que tudo se encaixe em algo robusto, escalável e fácil de manter. Prefiro tirar ideias do papel e fazer funcionar a dominar a teoria sem colocar em prática.
-
-Quando não estou programando, estou jogando e pensando em como aquela mecânica foi implementada, lendo, ou pintando quadros com spray — onde o planejamento das camadas importa tanto quanto o resultado final.
-
-Estudante de Ciência da Computação na Universidade Tiradentes (UNIT), com experiência em projetos acadêmicos e institucionais desde o backend até o deploy.
+Estudante de Ciência da Computação na UNIT, com experiência em projetos acadêmicos e institucionais. Gosto da parte de planejar e estruturar — definir stack, organizar componentes, documentar — e prefiro colocar em prática do que dominar a teoria sem aplicar.
 
 ---
 
 ## 🖥️ Backend
-
-O lugar onde a arquitetura mais aparece. Projeto sistemas com separação clara de responsabilidades, padrões como Strategy e injeção de dependência, e testes automatizados como parte do processo — não como etapa final.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
@@ -32,8 +26,7 @@ O lugar onde a arquitetura mais aparece. Projeto sistemas com separação clara 
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 
-**Projeto em destaque:**
-- [**Provas Online (SEED)**](https://provasonline-frontend-lksp.vercel.app/) — API REST para gestão de exames acadêmicos. Autenticação JWT, controle de acesso por papéis (Admin, Professor, Aluno), geração automática de questões e dashboard em tempo real. FastAPI + PostgreSQL.
+- [**Provas Online (SEED)**](https://provasonline-frontend-lksp.vercel.app/) — API REST para gestão de exames acadêmicos com autenticação JWT e controle de acesso por papéis. FastAPI + PostgreSQL.
 - [**Randongeon**](https://github.com/JPNeiva153020/Randongeon) — RPG textual com geração procedural. FastAPI + React/TS. 352+ testes unitários, ~96% de cobertura.
 
 ---
@@ -47,20 +40,16 @@ O lugar onde a arquitetura mais aparece. Projeto sistemas com separação clara 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 
-**Projeto em destaque:**
 - [**Provas Online (SEED)**](https://provasonline-frontend-lksp.vercel.app/) — Interface React em produção no Vercel, desenvolvida durante residência tecnológica institucional.
 
 ---
 
 ## 🎮 Jogos
 
-Projetos onde a lógica de negócio é o jogo. Boas práticas não somem porque o contexto é lúdico — e jogar bem significa planejar bem.
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
 
-**Projeto em destaque:**
-- [**Randongeon**](https://github.com/JPNeiva153020/Randongeon) — Combate por turnos, inimigos com dificuldade escalável, chefões a cada 5 andares e geração procedural de salas via padrão Strategy.
+- [**Randongeon**](https://github.com/JPNeiva153020/Randongeon) — Combate por turnos, inimigos com dificuldade escalável, chefões a cada 5 andares e geração procedural via padrão Strategy.
 
 ---
 
@@ -69,7 +58,7 @@ Projetos onde a lógica de negócio é o jogo. Boas práticas não somem porque 
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
 
-Desenvolvimento mobile com Flutter/Dart, com foco em validar a ideia antes de escalar — protótipo funcional primeiro, arquitetura depois.
+Experiência com Flutter/Dart no desenvolvimento de aplicativos mobile.
 
 ---
 
